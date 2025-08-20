@@ -1,0 +1,8 @@
+train_manifest: "data/manifests/train.json"
+val_manifest: "data/manifests/val.json"
+sr_master: 48000
+sr_set: [16000, 22050, 24000, 32000, 44100, 48000]
+duration: 4.0   # crop duration in seconds
+augmentations:
+  spec_augment: true
+  noise: false

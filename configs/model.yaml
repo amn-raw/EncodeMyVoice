@@ -1,0 +1,8 @@
+embedding_dim: 256
+bandwidth_dim: 96
+frontend: "sincnet"   # options: mel, sincnet, leaf
+backbone: "ecapa"     # options: ecapa, conformer, res2net
+losses:
+  amsoftmax_margin: 0.35
+  amsoftmax_scale: 30
+  contrastive_temp: 0.07
